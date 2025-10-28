@@ -2,6 +2,7 @@ package dev.matheuslf.desafio.inscritos.model;
 
 
 import jakarta.persistence.*;
+import org.springframework.data.annotation.CreatedDate;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
@@ -27,6 +28,7 @@ public class Project {
 
     private String description;
 
+    @CreatedDate
     private LocalDate startDate;
 
     private LocalDate endDate;
